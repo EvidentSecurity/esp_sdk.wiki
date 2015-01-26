@@ -1,6 +1,9 @@
-# Reports
+## Actions
 
-## List
+- [List](#list)
+- [Show](#show)
+
+### List
 List action is a pageable response with a total of 5 reports per page.
 ```ruby
 api.reports.list
@@ -11,10 +14,10 @@ api.reports.list
   }]
 ```
 
-## Show
+### Show
 Show a specific report.
 
-### Parameters
+Parameters:
 - id 
   - (**required**) The id of the report
 
