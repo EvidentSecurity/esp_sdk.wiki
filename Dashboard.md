@@ -1,5 +1,3 @@
-# Dashboard
-
 ## Actions
 
 - [List](#list)
