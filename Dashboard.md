@@ -3,8 +3,11 @@
 - [List](#list)
 - [Timewarp](#timewarp)
 
-### List
-List your current dashboard stats
+## List
+
+List your current dashboard stats.
+
+#### Example
 
 ```ruby
 api.dashboard.list
@@ -212,17 +215,22 @@ api.dashboard.list
   }
 ```
 
-### Timewarp
+## Timewarp
+
 This endpoint is used for returning dashboard stats at a specific hour in the past
 
-Parameters:
-- time
-  - (**required**) Datetime in unix time format (1413999010). 
+#### Parameters
 
-    Since Reports are created at the beginning of the hour, 
-    the time sent is converted to the beginning of the hour 
-    and stats of reports for that hour are returned.
-    
+Name | Type	| Description
+---- | ---- | -----------
+time  | integer | **Required.** Datetime in unix time format (ex: 1413999010)
+
+**Note:** Since Reports are created at the beginning of the hour,
+the time sent is converted to the beginning of the hour
+and stats of reports for that hour are returned.
+
+#### Example
+
 ```ruby
 api.dashboard.timewarp(time: '1413999010')
 > {
