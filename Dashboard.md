@@ -1,3 +1,7 @@
+This endpoint returns stats that are used to drive our dashboard.
+
+**Note:** This endpoint should not be considered stable. It may change without notice as we add features to our dashboard.
+
 ## Actions
 
 - [List](#list)
