@@ -5,7 +5,7 @@ Read more information:
 - [[Pagination|Pagination]]
 
 Endpoint Information
-- [[ESP API|ESP-API]]
+- [[ESP APIs|ESP-APIs]]
 - [[Custom Signatures|Custom-Signatures]]
 - [[Dashboard|Dashboard]]
 - [[External Accounts|External-Accounts]]
